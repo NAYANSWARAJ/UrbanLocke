@@ -315,11 +315,11 @@ UrbanLocker is deployed using Render, with MongoDB Atlas used for database hosti
 
 ## 👨‍💻 Author
 
-**Ankit Raj**
+**Nayan Swaraj**
 
-B.Tech — Computer Science and Engineering
+B.Tech — Computer Science and bussiness system
 
-- GitHub: [@urankit19](https://github.com/urankit19)
+- GitHub: [@NAYANSWARAJ](https://github.com/NAYANSWARAJ)
 
 ---
 
